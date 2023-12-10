@@ -26,4 +26,10 @@ The next step is configuration the application.
 
 ## Installation on MacOS
 1. [Download macOS installer](https://github.com/SergeyGadzhilov/SKVM/wiki/Download-installers)
-2. 
+2. Run the downloaded dmg file and you will see the following screen.
+<img src="https://github.com/SergeyGadzhilov/SKVM/blob/master/docs/installation/macOS/install.png" height="300" width="500"/>
+
+3. Just drag and drop the application icon into the Applications folder.
+
+Congratulations the application is installed on you computer.\
+The next step is configuration the application.
