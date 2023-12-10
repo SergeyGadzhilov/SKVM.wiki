@@ -23,3 +23,7 @@ SKVM can be installed on the following platforms:
 
 Congratulations the application is installed on you computer.\
 The next step is configuration the application.
+
+## Installation on MacOS
+1. [Download macOS installer](https://github.com/SergeyGadzhilov/SKVM/wiki/Download-installers)
+2. 
