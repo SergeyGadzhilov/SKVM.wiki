@@ -1,7 +1,6 @@
 SKVM can be installed on the following platforms:
 1. Windows
 2. MacOS
-3. Linux
 
 ## Installation on Windows 
 1. [Download windows installer](https://github.com/SergeyGadzhilov/SKVM/wiki/Download-installers)
