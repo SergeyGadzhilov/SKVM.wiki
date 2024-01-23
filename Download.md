@@ -18,5 +18,5 @@ The latest x64 installer you can find using the following link [SKVM-0.0.2-MacOS
 
 ## Linux
 There are two installer for Linux: DEB and RPM. \
-The latest DEB installer can be downloaded using the following link: [SKVM-0.0.2-Linux.deb](https://github.com/SergeyGadzhilov/SKVM/releases/download/0.0.1/SKVM-0.0.2-Linux.deb). \
-The latest RPM installer you can find using the following link: [SKVM-0.0.2-Linux.rpm](https://github.com/SergeyGadzhilov/SKVM/releases/download/0.0.1/SKVM-0.0.2-Linux.rpm)
+The latest DEB installer can be downloaded using the following link: [SKVM-0.0.2-Linux.deb](https://github.com/SergeyGadzhilov/SKVM/releases/download/0.0.2/SKVM-0.0.2-Linux.deb). \
+The latest RPM installer you can find using the following link: [SKVM-0.0.2-Linux.rpm](https://github.com/SergeyGadzhilov/SKVM/releases/download/0.0.2/SKVM-0.0.2-Linux.rpm)
