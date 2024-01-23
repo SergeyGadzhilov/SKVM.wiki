@@ -3,7 +3,7 @@ SKVM can be installed on the following platforms:
 2. MacOS
 
 ## Installation on Windows 
-1. [Download windows installer](https://github.com/SergeyGadzhilov/SKVM/wiki/Download-installers)
+1. [Download windows installer](https://github.com/SergeyGadzhilov/SKVM/wiki/Download)
 2. Run the installer and you will see setup welcome page where you need to click button "Next>" \
    <img src="https://github.com/SergeyGadzhilov/SKVM/blob/master/docs/installation/windows/setup_welcome.png" height="300" width="350"/>
 
@@ -24,7 +24,7 @@ Congratulations the application is installed on you computer.\
 The next step is configuration the application.
 
 ## Installation on MacOS
-1. [Download macOS installer](https://github.com/SergeyGadzhilov/SKVM/wiki/Download-installers)
+1. [Download macOS installer](https://github.com/SergeyGadzhilov/SKVM/wiki/Download)
 2. Run the downloaded dmg file and you will see the following screen.
 <img src="https://github.com/SergeyGadzhilov/SKVM/blob/master/docs/installation/macOS/install.png" height="300" width="500"/>
 
